@@ -1,7 +1,6 @@
 # Uge 1
 ## 11. Maj - Onsdag
-* Opsætning af repository
-* Kravspecifikation
+Kravspecifikation
 
 ## 12. Maj - Torsdag
 Kravspecifikation
@@ -11,4 +10,10 @@ Store Bededag
 
 # Uge 2
 ## 16. Maj - Mandag 
-Kravspecifikation
+* Kravspecifikation
+* Opsætning af repository
+* Opsætning af Kanban Boards
+* Opsætning af Wiki
+
+## 17. Maj - Mandag
+* Opsætning af Wiki
