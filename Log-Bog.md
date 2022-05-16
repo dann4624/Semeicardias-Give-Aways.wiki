@@ -1,13 +1,13 @@
 # Uge 1
-## Onsdag 11. Maj
+## 11. Maj - Onsdag
 * Opsætning af repository
 * Kravspecifikation
 
-## Torsdag 12. Maj
+## 12. Maj - Torsdag
 Kravspecifikation
 
-## Fredag 13. Maj
+## 13. Maj - Fredag
 Store Bededag
 
-## Mandag 16. Maj
+## 16. Maj - Mandag 
 Kravspecifikation
