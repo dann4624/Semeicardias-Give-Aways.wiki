@@ -18,6 +18,6 @@ Store Bededag
 ## 17. Maj - Mandag
 Opsætning af Wiki
 
-## 17. Maj - Mandag
+## 18. Maj - Mandag
 * Basic Setup
 * Authentication
