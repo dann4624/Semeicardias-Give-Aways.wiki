@@ -15,9 +15,23 @@ Store Bededag
 * Opsætning af Kanban Boards
 * Opsætning af Wiki
 
-## 17. Maj - Mandag
+## 17. Maj - Tirsdag
 Opsætning af Wiki
 
-## 18. Maj - Mandag
+## 18. Maj - Onsdag
 * Basic Setup
 * Authentication
+
+## 19. Maj - Torsdag
+**General: **
+* Models
+* Views
+* Controllers
+* Routes
+
+## 20. Maj - Fredag
+**General: **
+* Models
+* Views
+* Controllers
+* Routes
