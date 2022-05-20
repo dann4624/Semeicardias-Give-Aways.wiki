@@ -30,7 +30,7 @@ Opsætning af Wiki
 * Routes
 
 ## 20. Maj - Fredag
-**General: **
+**General** : 
 * Models
 * Views
 * Controllers
