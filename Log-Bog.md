@@ -23,11 +23,14 @@ Opsætning af Wiki
 * Authentication
 
 ## 19. Maj - Torsdag
-**General: **
+**General** : 
 * Models
 * Views
 * Controllers
 * Routes
+
+**Specific** :
+None
 
 ## 20. Maj - Fredag
 **General** : 
@@ -35,3 +38,6 @@ Opsætning af Wiki
 * Views
 * Controllers
 * Routes
+
+**Specific** :
+None
